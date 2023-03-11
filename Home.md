@@ -1,4 +1,4 @@
-/// <summary>
+/// <summary>  https://www.ryadel.com/en/check-ip-address-within-given-subnet-mask-c-sharp/
 /// Returns TRUE if the given IP address is contained in the given subnetmask, FALSE otherwise.
 /// Examples:
 /// - IsInSubnet("192.168.5.1", "192.168.5.85/24") -> TRUE
